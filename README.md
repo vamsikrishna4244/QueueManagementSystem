@@ -292,15 +292,23 @@ Useful URLs:
 
 ## 13. Screenshots
 
-Place captured screenshots inside `docs/screenshots/` and link them below:
+### Public Lobby Display Board & Login
+![Public Lobby Display Board](docs/screenshots/display-board.png)
+![Login Screen](docs/screenshots/login.png)
 
-| Screen | Preview |
-| --- | --- |
-| Public Lobby Display Board | `docs/screenshots/display-board.png` *(add capture)* |
-| Customer Dashboard & Chatbot | `docs/screenshots/customer-dashboard.png` *(add capture)* |
-| Staff Live Queue | `docs/screenshots/staff-queue.png` *(add capture)* |
-| Reception Front Desk | `docs/screenshots/reception-desk.png` *(add capture)* |
-| Admin Analytics & 360° Staff Profile | `docs/screenshots/admin-analytics.png` *(add capture)* |
+### Customer Portal (Live Tracking & Support Chatbot)
+![Customer Dashboard](docs/screenshots/customer-dashboard.png)
+
+### Staff Live Queue Console
+![Staff Live Queue](docs/screenshots/staff-queue.png)
+
+### Reception Front Desk (Attendance & Device-Locked Check-In)
+![Reception Front Desk](docs/screenshots/reception-desk.png)
+
+### Admin Dashboard, Full-Year Analytics & 360° Staff Profile
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+![Admin Analytics — Full Year 2026](docs/screenshots/admin-analytics.png)
+![Admin 360° Staff Profile](docs/screenshots/admin-staff-360.png)
 
 ---
 
