@@ -238,8 +238,8 @@ Base URL: `http://localhost:5000/api` (all protected routes expect `Authorizatio
 
 ### Setup
 ```bash
-git clone https://github.com/<your-username>/queuepilot-mern-queue-management.git
-cd queuepilot-mern-queue-management
+git clone https://github.com/vamsikrishna4244/QueueManagementSystem.git
+cd QueueManagementSystem
 
 # Install backend & frontend dependencies
 npm --prefix server install
