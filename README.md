@@ -288,6 +288,23 @@ Useful URLs:
 - Public Lobby Display Board: `http://localhost:5173/display`
 - API Health Check: `http://localhost:5000/api/health`
 
+### Demo Login Credentials (Local / Evaluation)
+
+> *Note: These are sample application accounts created by `npm run seed` / `npm run seed:demo` for local evaluation and testing. Change all passwords before using real user data.*
+
+| Role | Name | Email | Password |
+| --- | --- | --- | --- |
+| **Admin** | QueuePilot Admin | `admin@queuepilot.local` | `Admin@1234` |
+| **Receptionist** | Priya Nair | `reception@queuepilot.local` | `Reception@1234` |
+| **Staff** (`GEN`, `DEN`) | Maya Patel | `staff.clinic@queuepilot.local` | `Staff@1234` |
+| **Staff** (`DEN`) | Dr. Kabir Rao | `staff.dental@queuepilot.local` | `Staff@1234` |
+| **Staff** (`BIL`, `LAB`) | Arjun Verma | `staff.desk@queuepilot.local` | `Staff@1234` |
+| **Staff** (`CAR`, `GEN`) | Dr. Anjali Menon | `staff.cardio@queuepilot.local` | `Staff@1234` |
+| **Staff** (`PHR`, `LAB`) | Rohan Kulkarni | `staff.pharmacy@queuepilot.local` | `Staff@1234` |
+| **Customer** | Riya Sharma | `customer@queuepilot.local` | `Customer@1234` |
+
+*(Additional seeded demo customer accounts also use `Customer@1234`.)*
+
 ---
 
 ## 13. Screenshots
