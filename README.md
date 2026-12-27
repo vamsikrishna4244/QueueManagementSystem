@@ -2,6 +2,12 @@
 
 **Tagline:** *Smart Queues. Faster Service. Better Experiences.*
 
+### Live Deployment
+- **Web App (Vercel):** https://queue-management-system-mu-wheat.vercel.app
+- **Public Lobby Display Board:** https://queue-management-system-mu-wheat.vercel.app/display
+- **Backend API Health (Render):** https://queuepilot-api-3dbq.onrender.com/api/health
+- **GitHub Repository:** https://github.com/vamsikrishna4244/QueueManagementSystem
+
 QueuePilot is a full-stack **MERN + Socket.IO** platform built for clinics, banks, service centres, educational institutions, and support desks. It replaces physical waiting lines with digital appointments, atomic queue tokens, live queue positions, estimated wait times, role-scoped dashboards, and real-time lobby displays.
 
 ---
