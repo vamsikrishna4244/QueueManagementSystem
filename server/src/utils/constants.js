@@ -1,0 +1,49 @@
+export const ROLES = Object.freeze({
+  CUSTOMER: 'customer',
+  STAFF: 'staff',
+  RECEPTIONIST: 'receptionist',
+  ADMIN: 'admin',
+});
+
+export const ALL_ROLES = Object.values(ROLES);
+
+export const QUEUE_STATUS = Object.freeze({
+  WAITING: 'Waiting',
+  CALLED: 'Called',
+  SERVING: 'Serving',
+  COMPLETED: 'Completed',
+  SKIPPED: 'Skipped',
+  CANCELLED: 'Cancelled',
+});
+
+export const ALL_QUEUE_STATUSES = Object.values(QUEUE_STATUS);
+
+export const ACTIVE_QUEUE_STATUSES = Object.freeze([
+  QUEUE_STATUS.WAITING,
+  QUEUE_STATUS.CALLED,
+  QUEUE_STATUS.SERVING,
+]);
+
+export const CANCELLABLE_STATUSES = Object.freeze([
+  QUEUE_STATUS.WAITING,
+  QUEUE_STATUS.CALLED,
+]);
+
+export const TERMINAL_STATUSES = Object.freeze([
+  QUEUE_STATUS.COMPLETED,
+  QUEUE_STATUS.SKIPPED,
+  QUEUE_STATUS.CANCELLED,
+]);
+
+export const ALLOWED_TRANSITIONS = Object.freeze({
+  [QUEUE_STATUS.WAITING]: [QUEUE_STATUS.CALLED, QUEUE_STATUS.CANCELLED],
+  [QUEUE_STATUS.CALLED]: [
+    QUEUE_STATUS.SERVING,
+    QUEUE_STATUS.SKIPPED,
+    QUEUE_STATUS.CANCELLED,
+  ],
+  [QUEUE_STATUS.SERVING]: [QUEUE_STATUS.COMPLETED],
+  [QUEUE_STATUS.COMPLETED]: [],
+  [QUEUE_STATUS.SKIPPED]: [QUEUE_STATUS.WAITING],
+  [QUEUE_STATUS.CANCELLED]: [],
+});
