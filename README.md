@@ -395,3 +395,9 @@ Documented below are the **actual development activities** performed using the *
 - QR code token slips and mobile check-in scanning at reception.
 - Automated Playwright end-to-end browser tests in CI/CD (GitHub Actions).
 - Exportable PDF payslips and scheduled monthly payroll reports.
+
+---
+
+## 18. License
+
+This project is licensed under the [MIT License](LICENSE).
